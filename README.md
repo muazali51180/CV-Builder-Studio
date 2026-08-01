@@ -83,6 +83,12 @@ The current product is designed around a direct browser export experience:
 
 The project is currently a polished static prototype for a professional browser-based CV builder with live preview, saved drafts, ATS analysis, and export support.
 
+## 📸 Project Preview
+
+### Dashboard
+
+![Dashboard](assets/Screenshots/dashboard.png)
+
 ## License
 
 This project is licensed under the MIT License.
