@@ -1,94 +1,245 @@
-# CV Builder Studio
+# 🚀 CV Builder Studio
 
-A browser-based CV builder and resume export workspace that lets users create a professional resume by editing their details, selecting a template, previewing the final result live, and exporting it in multiple formats.
+<p align="center">
+  <img src="assets/Screenshots/dashboard.png" alt="CV Builder Studio Dashboard" width="100%">
+</p>
 
-## Project Vision
+<p align="center">
+  <strong>A modern browser-based Resume & CV Builder with live preview, ATS analysis, customizable templates, theme personalization, and multi-format export.</strong>
+</p>
 
-This project is focused on one single idea: a clean, fast, and professional CV builder that helps a user build a resume in the browser without needing a backend or a heavy desktop application.
+<p align="center">
 
-## Purpose
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![MIT License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)
 
-The purpose of this project is to let a job seeker or professional:
+</p>
 
-- enter their resume data in guided form fields
-- choose a visual resume layout
-- preview the result live
-- save multiple CV drafts locally
-- export the final CV as PDF, HTML, PNG, JSON, or DOCX
+---
 
-## Core Features
+# 🌐 Live Demo
 
-- Template picker with multiple resume styles
-- Live CV preview panel
-- Theme customizer and dark mode toggle
-- Section reordering for layout control
-- Saved CV snapshot management
-- ATS and resume analysis insights
-- Format-selective export workflow
-- One-click build and download action
+### 👉 https://muazali51180.github.io/CV-Builder-Studio/
 
-## Tech Stack
+---
 
-- HTML5
-- CSS3
-- JavaScript
-- Local browser storage
-- CDN-based document export libraries for PDF, PNG, and DOCX generation
+# 📖 Overview
 
-## Folder Structure
+CV Builder Studio is a modern, responsive, browser-based resume builder designed to simplify professional resume creation.
+
+Users can enter their personal information, customize resume styles, preview changes instantly, save multiple drafts locally, and export resumes into multiple formats without requiring any backend server.
+
+The project focuses on delivering a premium user experience while remaining lightweight, fast, and completely client-side.
+
+---
+
+# ✨ Features
+
+## Resume Builder
+
+- Live Resume Preview
+- Multiple Resume Templates
+- Guided Resume Sections
+- Responsive Layout
+- Profile Photo Upload
+
+---
+
+## Customization
+
+- Theme Customizer
+- Dark Mode
+- Primary Color Selection
+- Font Family Selection
+- Font Size Control
+- Layout Spacing Controls
+
+---
+
+## Resume Quality
+
+- ATS Score Analysis
+- Resume Suggestions
+- Resume Quality Indicator
+- Professional Resume Structure
+
+---
+
+## Export
+
+Supports exporting as:
+
+- PDF
+- HTML
+- PNG
+- DOCX
+- JSON
+
+---
+
+## Draft Management
+
+- Save Drafts
+- Load Saved Drafts
+- Delete Drafts
+- Browser Local Storage
+
+---
+
+# 📸 Screenshots
+
+## Dashboard
+
+![](assets/Screenshots/dashboard.png)
+
+---
+
+## Template Selection
+
+![](assets/Screenshots/templates.png)
+
+---
+
+## Dark Mode
+
+![](assets/Screenshots/dark-mode.png)
+
+---
+
+# 🛠 Tech Stack
+
+| Technology | Purpose |
+|------------|---------|
+| HTML5 | Structure |
+| CSS3 | Styling |
+| JavaScript (Vanilla) | Application Logic |
+| Local Storage API | Draft Saving |
+| DOM API | Live Rendering |
+
+---
+
+# 📂 Folder Structure
 
 ```text
-CV/
-├── index.html
-├── css/
+CV-Builder-Studio
+│
+├── assets
+│   ├── images
+│   └── Screenshots
+│
+├── css
 │   └── styles.css
-├── js/
+│
+├── js
 │   └── script.js
-├── assets/
-│   ├── favicon.svg
-│   └── images/
-├── docs/
-│   ├── PROJECT_PROGRESS_SUMMARY.md
-│   ├── MISSING_FEATURES_ROADMAP.md
-│   └── FOLDER_STRUCTURE.md
+│
+├── docs
+│
+├── index.html
 ├── README.md
-├── UI_UX_GUIDE.md
-└── LICENSE
+├── LICENSE
+└── .gitignore
 ```
 
-## How to Run
+---
 
-From the project root, start a local static server:
+# 🚀 Getting Started
+
+Clone the repository
 
 ```bash
-python -m http.server 8000
+git clone https://github.com/muazali51180/CV-Builder-Studio.git
 ```
 
-Then open:
+Open project
+
+```bash
+cd CV-Builder-Studio
+```
+
+Run locally
+
+Simply open:
 
 ```text
-http://localhost:8000
+index.html
 ```
 
-## Export Workflow
+or use VS Code Live Server.
 
-The current product is designed around a direct browser export experience:
+---
 
-1. fill the builder form
-2. choose the resume template
-3. choose the export format
-4. click the export action to download the final file
+# 💡 Key Highlights
 
-## Project Status
+- Fully Responsive
+- Browser Based
+- No Backend Required
+- Modern UI
+- ATS Friendly
+- Professional Resume Templates
+- Dark Mode Support
+- Theme Personalization
+- Multiple Export Formats
+- Fast Performance
 
-The project is currently a polished static prototype for a professional browser-based CV builder with live preview, saved drafts, ATS analysis, and export support.
+---
 
-## 📸 Project Preview
+# 🎯 Future Roadmap
 
-### Dashboard
+- AI Resume Generator
+- AI Cover Letter Generator
+- LinkedIn Profile Import
+- Resume Parser
+- User Authentication
+- Cloud Storage
+- Resume Sharing
+- More Premium Templates
+- Drag & Drop Sections
+- Multi-language Support
 
-![Dashboard](assets/Screenshots/dashboard.png)
+---
 
-## License
+# 🤝 Contributing
+
+Contributions are welcome.
+
+If you'd like to improve this project:
+
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push your branch
+5. Open a Pull Request
+
+---
+
+# 📄 License
 
 This project is licensed under the MIT License.
+
+---
+
+# 👨‍💻 Author
+
+**Muaz Ali**
+
+GitHub:
+https://github.com/muazali51180
+
+---
+
+# ⭐ Support
+
+If you found this project helpful:
+
+⭐ Star this repository
+
+Share it with others and feel free to contribute.
+
+---
+
+<p align="center">
+Made with ❤️ by Muaz Ali
+</p>
