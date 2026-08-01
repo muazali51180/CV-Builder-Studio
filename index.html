@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Create and download your professional CV with multiple templates." />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <title>CV Builder Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader-ring"></div>
+      <p>Preparing CV Builder</p>
+    </div>
+
+    <div class="app-shell">
+      <aside class="builder-sidebar">
+        <div class="sidebar-header">
+          <p class="eyebrow">CV Builder</p>
+          <h1>Create Your Resume</h1>
+        </div>
+
+        <div class="sidebar-scroll">
+          <section class="panel">
+            <h2>Choose Template</h2>
+            <div class="template-picker" id="templatePicker">
+              <button class="template-card is-selected" data-template="classic" type="button">
+                <span class="template-preview classic-preview"></span>
+                <span>Classic</span>
+              </button>
+              <button class="template-card" data-template="modern" type="button">
+                <span class="template-preview modern-preview"></span>
+                <span>Modern</span>
+              </button>
+              <button class="template-card" data-template="minimal" type="button">
+                <span class="template-preview minimal-preview"></span>
+                <span>Minimal</span>
+              </button>
+              <button class="template-card" data-template="executive" type="button">
+                <span class="template-preview executive-preview"></span>
+                <span>Executive</span>
+              </button>
+              <button class="template-card" data-template="creative" type="button">
+                <span class="template-preview creative-preview"></span>
+                <span>Creative</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="panel">
+            <h2>Theme Customizer</h2>
+            <div class="input-grid compact-grid">
+              <label>
+                Primary Color
+                <input type="color" id="themeColorInput" value="#2563eb" />
+              </label>
+              <label>
+                Font
+                <select id="themeFontInput">
+                  <option value="Inter">Inter</option>
+                  <option value="Poppins">Poppins</option>
+                  <option value="Georgia">Georgia</option>
+                  <option value="Tahoma">Tahoma</option>
+                </select>
+              </label>
+              <label>
+                Font Size
+                <input type="range" id="themeFontSizeInput" min="14" max="20" value="16" />
+              </label>
+              <label>
+                Spacing
+                <input type="range" id="themeSpacingInput" min="0.8" max="1.4" step="0.05" value="1" />
+              </label>
+            </div>
+          </section>
+
+          <section class="panel">
+            <h2>Reorder Preview Sections</h2>
+            <div class="section-order-list" id="sectionOrderList">
+              <div class="section-order-item" draggable="true" data-section="summary">Summary</div>
+              <div class="section-order-item" draggable="true" data-section="experience">Experience</div>
+              <div class="section-order-item" draggable="true" data-section="education">Education</div>
+              <div class="section-order-item" draggable="true" data-section="skills">Skills</div>
+              <div class="section-order-item" draggable="true" data-section="projects">Projects</div>
+              <div class="section-order-item" draggable="true" data-section="certifications">Certifications</div>
+            </div>
+          </section>
+
+          <form id="cvForm" class="cv-form">
+          <section class="panel">
+            <h2>Personal Details</h2>
+            <div class="input-grid">
+              <label>
+                Full Name
+                <input type="text" name="fullName" data-field value="Your Name" />
+              </label>
+              <label>
+                Professional Title
+                <input type="text" name="title" data-field value="Software Engineer" />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" data-field value="you@example.com" />
+              </label>
+              <label>
+                Phone
+                <input type="text" name="phone" data-field value="+92 300 0000000" />
+              </label>
+              <label>
+                Location
+                <input type="text" name="location" data-field value="Lahore, Pakistan" />
+              </label>
+              <label>
+                Website
+                <input type="text" name="website" data-field value="yourportfolio.com" />
+              </label>
+              <label>
+                Profile Photo
+                <input type="file" id="profileImage" accept="image/*" />
+              </label>
+            </div>
+          </section>
+
+          <section class="panel">
+            <h2>Professional Summary</h2>
+            <label>
+              Summary
+              <textarea name="summary" data-field rows="4">I build scalable, user-focused web products with strong engineering discipline, clean UI, and measurable business impact.</textarea>
+            </label>
+          </section>
+
+          <section class="panel">
+            <h2>Experience</h2>
+            <label>
+              Experience 1
+              <textarea name="experience1" data-field rows="4">Software Engineer • Company Name • 2024 - Present
+Built and maintained customer-facing web applications with React, Node.js, and cloud deployment workflows.</textarea>
+            </label>
+            <label>
+              Experience 2
+              <textarea name="experience2" data-field rows="4">Frontend Developer • Another Company • 2022 - 2024
+Created polished interfaces and improved performance through reusable components and better UX discipline.</textarea>
+            </label>
+          </section>
+
+          <section class="panel">
+            <h2>Education</h2>
+            <label>
+              Education 1
+              <textarea name="education1" data-field rows="3">B.E. in Computer Science • University Name • 2018 - 2022 • CGPA: 3.8/4.0</textarea>
+            </label>
+            <label>
+              Education 2
+              <textarea name="education2" data-field rows="3">Intermediate • College Name • 2016 - 2018 • 88%</textarea>
+            </label>
+          </section>
+
+          <section class="panel">
+            <h2>Skills</h2>
+            <label>
+              Skills
+              <textarea name="skills" data-field rows="3">HTML5, CSS3, JavaScript, React, Node.js, Python, MongoDB, PostgreSQL, Docker, Git, AWS</textarea>
+            </label>
+          </section>
+
+          <section class="panel">
+            <h2>Projects</h2>
+            <label>
+              Project 1
+              <textarea name="project1" data-field rows="4">Project One • Created a scalable e-commerce dashboard with a responsive UI and improved business operations.</textarea>
+            </label>
+            <label>
+              Project 2
+              <textarea name="project2" data-field rows="4">Project Two • Built a workflow analytics app that helped teams monitor performance and automate tasks.</textarea>
+            </label>
+          </section>
+
+          <section class="panel">
+            <h2>Certifications</h2>
+            <label>
+              Certifications
+              <textarea name="certifications" data-field rows="3">Full Stack Web Development • Coursera • 2024
+AWS Cloud Practitioner • AWS Skill Builder • 2024</textarea>
+            </label>
+          </section>
+          </form>
+        </div>
+      </aside>
+
+      <main class="preview-area">
+        <div class="preview-tools">
+          <button class="btn btn-secondary" id="darkModeToggle" type="button">Dark Mode</button>
+          <button class="btn btn-primary" id="downloadBtn" type="button">Download</button>
+          <button class="btn btn-secondary" id="printBtn" type="button">Print / Save as PDF</button>
+          <button class="btn btn-secondary" id="loadSampleBtn" type="button">Load Sample</button>
+          <button class="btn btn-secondary" id="resetBtn" type="button">Reset</button>
+          <button class="btn btn-secondary" id="saveCvBtn" type="button">Save CV</button>
+          <button class="btn btn-primary" id="buildAndDownloadBtn" type="button">Build &amp; Download</button>
+          <select class="saved-cv-select" id="exportFormatSelect" aria-label="Export format">
+            <option value="pdf">PDF</option>
+            <option value="html">HTML</option>
+            <option value="png">PNG</option>
+            <option value="json">JSON</option>
+            <option value="docx">DOCX</option>
+          </select>
+          <button class="btn btn-secondary export-status" id="exportStatus" type="button" aria-live="polite">Ready to export</button>
+          <div class="saved-cv-stack">
+            <select class="saved-cv-select" id="savedCvSelect" aria-label="Saved CVs">
+              <option value="">Saved CVs</option>
+            </select>
+            <div class="saved-cv-meta" id="savedCvMeta">No saved version selected</div>
+          </div>
+          <button class="btn btn-secondary" id="loadSavedCvBtn" type="button">Load Saved</button>
+          <button class="btn btn-secondary" id="deleteSavedCvBtn" type="button">Delete Saved</button>
+        </div>
+
+        <section class="insight-panel">
+          <div class="insight-card">
+            <div class="insight-label">ATS Score</div>
+            <div class="insight-score" id="atsScore">87%</div>
+            <div class="insight-list" id="atsSuggestions"></div>
+          </div>
+          <div class="insight-card">
+            <div class="insight-label">Resume Analyzer</div>
+            <div class="insight-list" id="resumeAnalyzer"></div>
+          </div>
+        </section>
+
+        <section class="preview-card">
+          <div class="preview-status">
+            <span class="status-dot"></span>
+            <span>Live Preview</span>
+            <span class="status-separator">•</span>
+            <span id="selectedTemplateLabel">Classic</span>
+          </div>
+          <div id="cvPreview" class="cv-template classic"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://unpkg.com/docx@8.5.0/build/index.umd.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

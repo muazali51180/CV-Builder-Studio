@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment and caches
+node_modules/
+.vite/
+.cache/
+
+# Editor folders
+.vscode/
+.idea/
+
+# Build artifacts
+*.log
