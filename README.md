@@ -25,6 +25,25 @@
 
 ---
 
+# 🧩 Case Study
+
+**Problem:** Students and fresh graduates need an ATS-friendly CV quickly, but most builders hide templates and exports behind sign-ups and paywalls.
+
+**Solution:** CV Builder Studio runs entirely in the browser — live preview, ATS score analysis, templates, theme customization, multiple drafts and multi-format export, with no account and no backend.
+
+**Architecture:**
+- Vanilla HTML, CSS and JavaScript — zero build step, instant load on GitHub Pages
+- Client-side state with local draft persistence, so user data never leaves the device
+- Print/export pipeline tuned for clean, selectable-text PDFs that ATS parsers can read
+
+**Key decisions:**
+- No backend by design: privacy, zero hosting cost, and nothing to maintain
+- ATS scoring built in, so users fix keyword and formatting issues before applying
+
+**Built by [Muaz Ali](https://muaz-ali-portfolio.vercel.app)** — full-stack developer, Lahore.
+
+---
+
 # 📖 Overview
 
 CV Builder Studio is a modern, responsive, browser-based resume builder designed to simplify professional resume creation.
